@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="GOLGOTHAMOLD – Raw Black Metal / DSBM project with Dungeon Synth and Dark Ambient elements from Baghdad, Iraq.">
+    <title>GOLGOTHAMOLD</title>
+</head>
+<body style="background-color:black; color:white; font-family:Arial, sans-serif; text-align:center; padding:50px;">
+    <h1>GOLGOTHAMOLD</h1>
+    <p>Raw Black Metal / DSBM project with Dungeon Synth and Dark Ambient elements.</p>
+    <p>Founded in 2025 in Baghdad, Iraq by Freak.</p>
+
+    <h2>Discography</h2>
+    <p><strong>Rușinea Fricii (2025)</strong> – First album, recorded at home. Themes: fear, vulnerability, internal struggle.</p>
+    <p><strong>Thrombosis (2026)</strong> – Second album. Themes: pain, psychological suffocation, heavy atmosphere.</p>
+
+    <h2>Listen / Watch</h2>
+    <p><a href="https://soundcloud.com/golgotha-mold?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing" target="_blank" style="color:white;">SoundCloud</a></p>
+    <p><a href="https://www.youtube.com/@GolgothaMold" target="_blank" style="color:white;">YouTube</a></p>
+</body>
+</html>
